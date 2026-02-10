@@ -1,0 +1,15 @@
+[configuration]
+
+entry_symbol = "godot_client_library_init" ; <--- Must match the GDE_EXPORT function name!
+compatibility_minimum = 4.5
+
+[libraries]
+
+macos.debug = "res://bin/libGodotClient.dylib"
+macos.release = "res://bin/libGodotClient.dylib"
+macos.debug.arm64 = "res://bin/libGodotClient.dylib"
+macos.release.arm64 = "res://bin/libGodotClient.dylib"
+windows.debug.x86_64 = "res://bin/GodotClient.dll"
+windows.release.x86_64 = "res://bin/GodotClient.dll"
+linux.debug.x86_64 = "res://bin/libGodotClient.so"
+linux.release.x86_64 = "res://bin/libGodotClient.so"

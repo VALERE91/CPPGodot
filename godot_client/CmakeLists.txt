@@ -1,0 +1,22 @@
+# Create the GDExtension Library
+# This must be a SHARED library so Godot can load it
+add_library(GodotClient SHARED
+    src/gd_example.cpp
+    src/register_types.cpp
+)
+
+# Link Everything Together
+target_link_libraries(GodotClient 
+    PRIVATE
+    godot::cpp     # The Godot Engine bindings
+    Client         # The client library
+)
+
+target_include_directories(GodotClient PRIVATE include)
+
+# Configuration for Godot
+# Godot requires the library to be in a specific folder (usually 'bin/')
+set_target_properties(GodotClient PROPERTIES
+    LIBRARY_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}/game/bin"
+    RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}/game/bin"
+)

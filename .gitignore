@@ -1,0 +1,57 @@
+# Godot
+.godot/
+*.gdscene
+*.gd.bak
+export/
+.import/
+
+# CMake
+build/
+cmake_build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+Makefile
+.cache/
+
+# C++
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.elf
+*.dSYM/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+bin/
+lib/
+dist/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+.Thumbs.db
+.directory
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+
+# Python cache (if using Python in the project)
+__pycache__/
+*.pyc
+
+# Project custom ignore
+game/bin
