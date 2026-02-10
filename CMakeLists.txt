@@ -25,13 +25,22 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(godot-cpp)
 
 # Fetch the Network Library
-# This pulls your code from GitHub and builds the Rust static lib
+# This pulls the code from GitHub and builds the Rust static lib
 FetchContent_Declare(
     snl
     GIT_REPOSITORY https://github.com/VALERE91/snl.git
     GIT_TAG master
 )
 FetchContent_MakeAvailable(snl)
+
+# Fetch the EnTT library
+# It will be used as a gameplay layer for the server and client library
+FetchContent_Declare(
+    entt
+    GIT_REPOSITORY https://github.com/skypjack/entt.git
+    GIT_TAG v3.16.0
+)
+FetchContent_MakeAvailable(entt)
 
 add_subdirectory(server)
 add_subdirectory(client)
